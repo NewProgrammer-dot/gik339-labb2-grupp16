@@ -10,7 +10,6 @@ function EventListenerTextField(event) // skapar en eventlistenertextfield funkt
     if (targetId === 'content') // Kontrollerar om elementets id är "content"
     {
         boxElement.innerHTML = event.target.value; // Skriver ut textfältets värde i div-elementet
-}
     }
 }
 // Kopplar en anonym funktion som lyssnar på förändringar i checkboxen
